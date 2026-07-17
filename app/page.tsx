@@ -161,14 +161,17 @@ export default function SeminibusLandingPage() {
             <a href="#technology" className="transition hover:text-white">Technologies</a>
             <a href="#global" className="transition hover:text-white">Global Reach</a>
             <a href="#contact" className="transition hover:text-white">Contact</a>
+<a href="/cl" className="transition hover:text-white font-semibold">CL</a>
           </nav>
 
           <a
-            href="mailto:jorge@seminibus.org?subject=Schedule%20a%20Meeting"
-            className="rounded-full border border-[#CBB79A]/70 px-5 py-2 text-sm font-medium text-[#F3EBDD] transition hover:bg-[#F3EBDD] hover:text-[#102B46]"
-          >
-            Schedule a Meeting
-          </a>
+  href="https://calendly.com/jorge-seminibus"
+  target="_blank"
+  rel="noreferrer"
+  className="rounded-full border border-[#CBB79A]/70 px-5 py-2 text-sm font-medium text-[#F3EBDD] transition hover:bg-[#F3EBDD] hover:text-[#102B46]"
+>
+  Schedule a Meeting
+</a>
         </div>
       </header>
 
@@ -484,11 +487,13 @@ export default function SeminibusLandingPage() {
             </p>
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
-                href="mailto:jorge@seminibus.org?subject=Schedule%20a%20Meeting"
-                className="inline-flex items-center justify-center rounded-full bg-[#F3EBDD] px-8 py-4 text-sm font-semibold text-[#102B46] transition hover:bg-white"
-              >
-                Schedule a Meeting
-              </a>
+  href="https://calendly.com/jorge-seminibus"
+  target="_blank"
+  rel="noreferrer"
+  className="inline-flex items-center justify-center rounded-full bg-[#F3EBDD] px-8 py-4 text-sm font-semibold text-[#102B46] transition hover:bg-white"
+>
+  Schedule a Meeting
+</a>
               <a
                 href="mailto:jorge@seminibus.org"
                 className="inline-flex items-center justify-center rounded-full border border-[#F3EBDD]/40 px-8 py-4 text-sm font-semibold text-[#F3EBDD] transition hover:bg-white/10"
